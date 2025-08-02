@@ -77,11 +77,14 @@ const Pricing = () => {
                   </div>
                 </div>
               ) : (
-                <button
-                  className={`px-4 py-2 font-semibold rounded transition ${plan.buttonColor}`}
-                >
-                  {plan.buttonText}
-                </button>
+                <a
+  href="https://wa.me/6281234567890?text=Halo%20saya%20mau%20gabung%20Tim%20Absurd!"
+  target="_blank"
+  rel="noopener noreferrer"
+  className={`block text-center px-4 py-2 font-semibold rounded transition ${plan.buttonColor}`}
+>
+  {plan.buttonText}
+</a>
               )}
             </div>
           ))}
