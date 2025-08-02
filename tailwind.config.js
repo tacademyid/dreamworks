@@ -1,0 +1,15 @@
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,jsx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        fredoka: ["'Fredoka'", "sans-serif"],
+        poppins: ["'Poppins'", "sans-serif"],
+      },
+    },
+  },
+  plugins: [],
+}
